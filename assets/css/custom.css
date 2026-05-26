@@ -1,0 +1,11 @@
+/* Prevenir FOUC (Flash of Unstyled Content) */
+body {
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s ease-in;
+}
+
+body.loaded {
+    visibility: visible;
+    opacity: 1;
+}

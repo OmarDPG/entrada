@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>SIAMEP - Sistema de Información Ambiental del Estado de Puebla</title>
+    <!-- CSS Personalizado -->
+    <link href="/assets/css/custom.css" rel="stylesheet" />
+    <!-- Material Symbols -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Google Fonts: Public Sans -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link rel="icon" type="image/png" href="/assets/img/favicon.ico" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Configuración de Tailwind -->
+    <script src="/assets/js/tailwind-config.js"></script>
+</head>
+
+<body
+    class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-antique-gold selection:text-primary">
+    <!-- Utility Bar -->
+    <!-- <div
+        class="bg-deep-maroon text-on-primary py-2 px-margin-desktop md:px-margin-desktop px-margin-mobile text-sm flex justify-end items-center gap-4 hidden md:flex">
+        <button class="font-label-md text-label-md hover:text-soft-gold transition-colors flex items-center gap-1">
+            <span class="material-symbols-outlined text-[18px]">accessibility_new</span> Accesibilidad
+        </button>
+        <button class="font-label-md text-label-md hover:text-soft-gold transition-colors flex items-center gap-1">
+            <span class="material-symbols-outlined text-[18px]">translate</span> Español
+        </button>
+    </div> -->
+    <!-- TopAppBar Component -->
+    <header
+        class="bg-surface-container-lowest dark:bg-surface-container-lowest sticky full-width top-0 z-50 border-b border-surface-variant dark:border-outline-variant flat no shadows">
+        <div
+            class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-20">
+            <!-- Brand Logo -->
+            <img src="/assets/img/DESARROLLO-SUSTENTABLE.svg" alt="Pensar en Grande" class="h-16 md:h-16 w-auto">
+            <!-- Navigation Links -->
+            <nav class="hidden lg:flex items-center gap-8">
+                <a class="text-on-surface-variant dark:text-on-surface-variant font-medium hover:text-vibrant-maroon dark:hover:text-soft-gold transition-colors duration-200 font-label-md text-label-md py-2"
+                    href="#">
+                    Trámites
+                </a>
+                <!-- Active Tab -->
+                <a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-primary dark:border-primary-fixed pb-1 hover:text-vibrant-maroon dark:hover:text-soft-gold transition-colors duration-200 font-label-md text-label-md opacity-80 transition-opacity"
+                    href="#">
+                    Sistemas
+                </a>
+                <a class="text-on-surface-variant dark:text-on-surface-variant font-medium hover:text-vibrant-maroon dark:hover:text-soft-gold transition-colors duration-200 font-label-md text-label-md py-2"
+                    href="#">
+                    Transparencia
+                </a>
+                <a class="text-on-surface-variant dark:text-on-surface-variant font-medium hover:text-vibrant-maroon dark:hover:text-soft-gold transition-colors duration-200 font-label-md text-label-md py-2"
+                    href="#">
+                    Biblioteca Digital
+                </a>
+                <a class="text-on-surface-variant dark:text-on-surface-variant font-medium hover:text-vibrant-maroon dark:hover:text-soft-gold transition-colors duration-200 font-label-md text-label-md py-2"
+                    href="#">
+                    Visor de Areas Naturales Protegidas
+                </a>
+            </nav>
+            <!-- Trailing Actions -->
+            <div class="flex items-center gap-4">
+                <p
+                    class="text-on-surface-variant dark:text-on-surface-variant font-medium hover:text-vibrant-maroon dark:hover:text-soft-gold transition-colors duration-200 font-label-md text-label-md py-2 flex items-center gap-1">
+                    <span class="material-symbols-outlined">visibility</span> Número de Visitas: 12345
+                </p>
+                <!-- Mobile Menu Toggle -->
+                <button class="lg:hidden text-primary">
+                    <span class="material-symbols-outlined text-3xl">menu</span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <!-- Hero Section -->
+    <section class="relative h-[600px] md:h-[700px] flex items-center justify-center bg-surface-container">
+        <!-- Background Image with prompt -->
+        <div class="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat"
+            data-alt="A majestic, wide-angle landscape photograph of the State of Puebla, Mexico, highlighting natural beauty and ecological diversity. The scene features lush green valleys rolling towards distant volcanoes under a clear, bright sky. The image has a professional, high-end institutional aesthetic, characterized by rich, natural colors and crisp focus. The overall lighting is bright and optimistic, suitable for a government portal emphasizing environmental stewardship, with a subtle overlay to ensure text readability."
+            style="background-image: url('/assets/img/imagen1.webp');">
+        </div>
+        <!-- Institutional Overlay -->
+        <div class="absolute inset-0 z-10 bg-deep-maroon/85 mix-blend-multiply"></div>
+        <div class="absolute inset-0 z-10 bg-gradient-to-t from-primary/90 to-transparent"></div>
+        <!-- Content -->
+        <div class="relative z-20 max-w-container-max px-margin-mobile md:px-margin-desktop mx-auto text-center">
+            <span
+                class="inline-block px-3 py-1 mb-6 border border-antique-gold/50 rounded-full font-label-md text-label-md text-soft-gold tracking-widest uppercase backdrop-blur-sm bg-primary/30">
+                Portal Oficial
+            </span>
+            <h1 class="font-display-lg text-display-lg text-on-primary mb-6 drop-shadow-md">
+                SIAMEP: Sistema de Información Ambiental del Estado de Puebla
+            </h1>
+            <p class="font-body-lg text-body-lg text-surface-bright max-w-3xl mx-auto mb-10 text-pretty opacity-90">
+                El portal central para el monitoreo, análisis y consulta de datos ambientales y territoriales.
+                Herramientas de vanguardia para la toma de decisiones y el desarrollo sustentable.
+            </p>
+            <a class="inline-flex items-center gap-2 bg-antique-gold text-primary font-label-md text-label-md px-8 py-4 rounded-full hover:bg-soft-gold transition-colors duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1"
+                href="#sistemas">
+                Acceder al SIAMEP
+                <span class="material-symbols-outlined text-lg">arrow_forward</span>
+            </a>
+        </div>
+    </section>
+    <!-- Systems Grid Section -->
+    <section class="py-section-padding px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto bg-background"
+        id="sistemas">
+        <div class="text-center mb-16">
+            <h2 class="font-headline-lg text-headline-lg text-primary mb-4 relative inline-block">
+                Sistemas Destacados
+                <div
+                    class="absolute -bottom-4 left-1/2 transform -translate-x-1/2 w-16 h-1 bg-antique-gold rounded-full">
+                </div>
+            </h2>
+            <p class="font-body-md text-body-md text-on-surface-variant mt-6 max-w-2xl mx-auto">
+                Acceda a las plataformas especializadas para la gestión, consulta y análisis de la información ambiental
+                del estado.
+            </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+            <!-- Card 1 -->
+            <div
+                class="bg-surface-container-lowest border border-surface-variant rounded-xl p-8 transition-all duration-300 hover:-translate-y-1 hover:border-antique-gold group relative overflow-hidden flex flex-col h-full">
+                <div
+                    class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-antique-gold to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                </div>
+                <div
+                    class="w-14 h-14 rounded-full bg-surface-container-low flex items-center justify-center mb-6 group-hover:bg-primary/5 transition-colors">
+                    <span class="material-symbols-outlined text-3xl text-primary" data-weight="fill">cloud</span>
+                </div>
+                <div class="font-caption text-caption text-on-surface-variant uppercase tracking-wider mb-2">
+                    Meteorología</div>
+                <h3 class="font-headline-md text-headline-md text-primary mb-3">Mesoescalar</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow">
+                    Este sistema te permitira realizar la modelación mesoescalar de los recursos eólico, solar y de calidad del aire con información generada por las Estaciones de Monitoreo Atmosférico de la Red Estatal de Monitoreo Atmosférico (REMA) con la finalidad de realizar pronosticos a mediano plazo.
+                </p>
+                <a class="inline-flex items-center gap-1 font-label-md text-label-md text-vibrant-maroon hover:text-antique-gold transition-colors mt-auto"
+                    href="#">
+                    Ver más detalles <span
+                        class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward_ios</span>
+                </a>
+            </div>
+            <!-- Card 2 -->
+            <div
+                class="bg-surface-container-lowest border border-surface-variant rounded-xl p-8 transition-all duration-300 hover:-translate-y-1 hover:border-antique-gold group relative overflow-hidden flex flex-col h-full">
+                <div
+                    class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-antique-gold to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                </div>
+                <div
+                    class="w-14 h-14 rounded-full bg-surface-container-low flex items-center justify-center mb-6 group-hover:bg-primary/5 transition-colors">
+                    <span class="material-symbols-outlined text-3xl text-primary" data-weight="fill">factory</span>
+                </div>
+                <div class="font-caption text-caption text-on-surface-variant uppercase tracking-wider mb-2">Control
+                    Industrial</div>
+                <h3 class="font-headline-md text-headline-md text-primary mb-3">REEP</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow">
+                    Una herramienta fundamental para la integracion del Registro Estatal de Emisiones del Estado de Puebla con la finalidad de recopilar la información escencial relacioanada con la emisiones de Compuestos y Gasesde Efecto Invernadero CyGEI en diversos sectores productivos del Estado.
+                </p>
+                <a class="inline-flex items-center gap-1 font-label-md text-label-md text-vibrant-maroon hover:text-antique-gold transition-colors mt-auto"
+                    href="#">
+                    Ver más detalles <span
+                        class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward_ios</span>
+                </a>
+            </div>
+            <!-- Card 3 -->
+            <div
+                class="bg-surface-container-lowest border border-surface-variant rounded-xl p-8 transition-all duration-300 hover:-translate-y-1 hover:border-antique-gold group relative overflow-hidden flex flex-col h-full">
+                <div
+                    class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-antique-gold to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                </div>
+                <div
+                    class="w-14 h-14 rounded-full bg-surface-container-low flex items-center justify-center mb-6 group-hover:bg-primary/5 transition-colors">
+                    <span class="material-symbols-outlined text-3xl text-primary" data-weight="fill">map</span>
+                </div>
+                <div class="font-caption text-caption text-on-surface-variant uppercase tracking-wider mb-2">Planeación
+                </div>
+                <h3 class="font-headline-md text-headline-md text-primary mb-3">Bitácora Ambiental</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow">
+                    Una herramienta que contiene el registro público de los avances del proceso de ordenamiento ecológico, con la fonalidad de; Rendir cuentas a la sociedad sobre el proceso de ordenamiento ecológico, simplificar la gestión de los proyectos de desarrollo, dar cumplimeinto a los proyectos de inversión pública y privada.
+                </p>
+                <a class="inline-flex items-center gap-1 font-label-md text-label-md text-vibrant-maroon hover:text-antique-gold transition-colors mt-auto"
+                    href="#">
+                    Ver más detalles <span
+                        class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward_ios</span>
+                </a>
+            </div>
+            <!-- Card 4 -->
+            <div
+                class="bg-surface-container-lowest border border-surface-variant rounded-xl p-8 transition-all duration-300 hover:-translate-y-1 hover:border-antique-gold group relative overflow-hidden flex flex-col h-full">
+                <div
+                    class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-antique-gold to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                </div>
+                <div
+                    class="w-14 h-14 rounded-full bg-surface-container-low flex items-center justify-center mb-6 group-hover:bg-primary/5 transition-colors">
+                    <span class="material-symbols-outlined text-3xl text-primary" data-weight="fill">location_on</span>
+                </div>
+                <div class="font-caption text-caption text-on-surface-variant uppercase tracking-wider mb-2">Geomática
+                </div>
+                <h3 class="font-headline-md text-headline-md text-primary mb-3">SITEP</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow">
+                    Sistema de Información Territorial del Estado de Puebla. Herramienta SIG para la visualización de
+                    capas espaciales, catastro y recursos naturales.
+                </p>
+                <a class="inline-flex items-center gap-1 font-label-md text-label-md text-vibrant-maroon hover:text-antique-gold transition-colors mt-auto"
+                    href="#">
+                    Ver más detalles <span
+                        class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward_ios</span>
+                </a>
+            </div>
+            <!-- Card 5 -->
+            <div
+                class="bg-surface-container-lowest border border-surface-variant rounded-xl p-8 transition-all duration-300 hover:-translate-y-1 hover:border-antique-gold group relative overflow-hidden flex flex-col h-full">
+                <div
+                    class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-antique-gold to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                </div>
+                <div
+                    class="w-14 h-14 rounded-full bg-surface-container-low flex items-center justify-center mb-6 group-hover:bg-primary/5 transition-colors">
+                    <span class="material-symbols-outlined text-3xl text-primary" data-weight="fill">water_drop</span>
+                </div>
+                <div class="font-caption text-caption text-on-surface-variant uppercase tracking-wider mb-2">Recursos
+                    Naturales</div>
+                <h3 class="font-headline-md text-headline-md text-primary mb-3">Hídrica Ambiental</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow">
+                    Plataforma para la gestión integral del recurso hídrico, monitoreo de cuencas, calidad del agua y
+                    disponibilidad en el estado.
+                </p>
+                <a class="inline-flex items-center gap-1 font-label-md text-label-md text-vibrant-maroon hover:text-antique-gold transition-colors mt-auto"
+                    href="#">
+                    Ver más detalles <span
+                        class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward_ios</span>
+                </a>
+            </div>
+            <!-- Card 6 -->
+            <div
+                class="bg-surface-container-lowest border border-surface-variant rounded-xl p-8 transition-all duration-300 hover:-translate-y-1 hover:border-antique-gold group relative overflow-hidden flex flex-col h-full">
+                <div
+                    class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-antique-gold to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                </div>
+                <div
+                    class="w-14 h-14 rounded-full bg-surface-container-low flex items-center justify-center mb-6 group-hover:bg-primary/5 transition-colors">
+                    <span class="material-symbols-outlined text-3xl text-primary"
+                        data-weight="fill">local_library</span>
+                </div>
+                <div class="font-caption text-caption text-on-surface-variant uppercase tracking-wider mb-2">
+                    Investigación</div>
+                <h3 class="font-headline-md text-headline-md text-primary mb-3">Biblioteca Digital</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow">
+                    Repositorio de consulta técnica, científica y legal en materia ambiental. Acceso a normatividad,
+                    estudios, artículos y publicaciones oficiales.
+                </p>
+                <a class="inline-flex items-center gap-1 font-label-md text-label-md text-vibrant-maroon hover:text-antique-gold transition-colors mt-auto"
+                    href="#">
+                    Ver más detalles <span
+                        class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward_ios</span>
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- Pre-Footer: Contact & Social -->
+    <section
+        class="bg-surface-container-high border-t border-surface-variant py-12 px-margin-mobile md:px-margin-desktop">
+        <div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex flex-col md:flex-row items-center gap-6 text-center md:text-left">
+                <div class="flex items-center gap-3 text-primary">
+                    <span class="material-symbols-outlined text-3xl">call</span>
+                    <div>
+                        <div class="font-label-md text-label-md text-on-surface-variant">Teléfono de Atención</div>
+                        <a class="font-headline-md text-headline-md text-primary hover:text-antique-gold transition-colors"
+                            href="tel:2222736800">(222) 2 73 68 00</a>
+                    </div>
+                </div>
+                <div class="hidden md:block w-px h-12 bg-outline-variant"></div>
+                <div class="flex items-center gap-3 text-primary">
+                    <span class="material-symbols-outlined text-3xl">location_city</span>
+                    <div>
+                        <div class="font-label-md text-label-md text-on-surface-variant">Dirección General</div>
+                        <div class="font-body-md text-body-md text-primary">San Andrés Cholula, Puebla</div>
+                    </div>
+                </div>
+            </div>
+            <div class="flex items-center gap-4">
+                <span class="font-label-md text-label-md text-on-surface-variant mr-2">Síguenos en:</span>
+                <a aria-label="Facebook"
+                    class="w-10 h-10 rounded-full bg-surface-container-lowest border border-surface-variant flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary hover:border-primary transition-all duration-300 shadow-sm"
+                    href="#">
+                    <!-- Simple SVG for Facebook as Material Icons lacks brand icons -->
+                    <svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+                        <path
+                            d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z">
+                        </path>
+                    </svg>
+                </a>
+                <a aria-label="Twitter / X"
+                    class="w-10 h-10 rounded-full bg-surface-container-lowest border border-surface-variant flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary hover:border-primary transition-all duration-300 shadow-sm"
+                    href="#">
+                    <!-- Simple SVG for X/Twitter -->
+                    <svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+                        <path
+                            d="M21.543 7.104c.015.211.015.423.015.636 0 6.507-4.954 14.01-14.01 14.01v-.003A13.94 13.94 0 0 1 0 19.539a9.88 9.88 0 0 0 1.154.059 9.878 9.878 0 0 0 6.126-2.112 4.934 4.934 0 0 1-4.604-3.417 4.964 4.964 0 0 0 2.228-.085 4.936 4.936 0 0 1-3.946-4.83v-.061a4.927 4.927 0 0 0 2.224.616A4.94 4.94 0 0 1 1.6 7.163a13.995 13.995 0 0 0 10.15 5.144 4.92 4.92 0 0 1 1.128-4.78 4.926 4.926 0 0 1 7.005.127 9.88 9.88 0 0 0 3.124-1.194 4.936 4.936 0 0 1-2.164 2.722 9.81 9.81 0 0 0 2.827-.77 9.88 9.88 0 0 1-2.457 2.549z">
+                        </path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- Footer Component -->
+    <footer
+        class="bg-surface-dim dark:bg-surface-dim full-width bg-surface-container-low dark:bg-surface-container-high flat no shadows transition-all duration-300">
+        <div
+            class="w-full p-16 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto flex flex-col gap-gutter">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 mb-8">
+                <img src="/assets/img/GOBPUE.svg" alt="Pensar en Grande" class="h-16 md:h-16 w-auto">
+                <img src="/assets/img/POR-AMOR.svg" alt="Pensar en Grande" class="h-12 md:h-12 w-auto">
+            </div>
+            <div class="w-full h-px bg-outline-variant/30 mb-6"></div>
+            <div class="text-on-background dark:text-on-background font-caption text-caption opacity-80">
+                © 2026 Gobierno del Estado de Puebla. Secretaría de Medio Ambiente, Desarrollo Sustentable y
+                Ordenamiento Territorial.
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
